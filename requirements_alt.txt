@@ -1,0 +1,11 @@
+flask
+opencv-python
+ultralytics
+numpy
+pandas
+openpyxl
+python-dotenv
+flask-cors
+pillow
+werkzeug
+scikit-learn
